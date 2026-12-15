@@ -4,7 +4,7 @@ A lightweight, single-file **Windows 10/11** script manager, automation hub, and
 
 ## Preview
 
-<img src="preview.png" alt="AHK Manager Enhanced Preview" width="100%">
+<img src="AHK%20Manager%20Enhanced%20Preview.png" alt="AHK Manager Enhanced Preview" width="100%">
 
 ## Features
 
